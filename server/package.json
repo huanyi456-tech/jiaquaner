@@ -1,0 +1,16 @@
+{
+  "name": "jiaquaner-server",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "家圈儿支付与复式账本后端（仅使用 Node 内置模块，零依赖）",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "start": "node src/server.js",
+    "seed": "node src/seed.js",
+    "test": "node --test \"tests/*.test.js\"",
+    "check": "for f in src/*.js tests/*.js; do node --check \"$f\" || exit 1; done"
+  }
+}

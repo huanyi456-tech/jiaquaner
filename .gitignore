@@ -1,0 +1,32 @@
+# 系统与编辑器
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# 依赖与构建产物
+node_modules/
+dist/
+build/
+coverage/
+
+# 后端运行时数据与密钥
+server/data/
+server/.env
+*.pem
+*.key
+*.log
+
+# 本地缓存与上传包
+.trae-html-share-packages/
+.screenshots/
+
+# 未纳入本开源仓库的本地资料与小程序工程
+family-circle-miniapp/
+pages/
+research/
+开发文档/
+services/
+assets/
+project.config.json
+project.private.config.json
