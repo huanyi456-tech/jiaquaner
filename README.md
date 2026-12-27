@@ -18,6 +18,48 @@
 | 连接与管理 | 消息中心、家庭工具箱、我的与家庭（成员、模式、数据备份） |
 | 管理 | 运营管理后台（成员、动态、审计、导出） |
 
+![家圈儿首页](docs/screenshots/home.jpg)
+
+## 界面预览
+
+> 以下截图使用内置演示数据（人物均为虚构），在 1440×1100 与 390×844 两种尺寸下实际运行截取。
+
+### 家庭空间
+
+| 家庭首页 | 家族树 |
+| --- | --- |
+| ![家庭首页](docs/screenshots/home.jpg)<br>**家庭首页** · 问候、家庭温度、动态与待办 | ![家族树](docs/screenshots/family.jpg)<br>**家族树** · 五代成员关系与人物档案 |
+| ![家庭相册](docs/screenshots/albums.jpg)<br>**家庭相册** · 照片分组与回忆 | ![网上祭奠](docs/screenshots/memorial.jpg)<br>**网上祭奠** · 纪念档案与忌日提醒 |
+| ![祭奠详情](docs/screenshots/memorial-detail.jpg)<br>**祭奠详情** · 献花、点烛、上香与留言 | ![任务墙](docs/screenshots/tasks.jpg)<br>**任务墙** · 家庭任务与积分 |
+
+### 一起行动
+
+| 家族活动 | 活动审批 |
+| --- | --- |
+| ![家族活动](docs/screenshots/activities.jpg)<br>**家族活动** · 报名、投票与分工 | ![活动审批](docs/screenshots/activity-approval.jpg)<br>**活动审批** · 通过后开放报名 |
+| ![心愿墙](docs/screenshots/wishes.jpg)<br>**心愿墙** · 家人的小愿望 | ![奖励墙](docs/screenshots/rewards.jpg)<br>**奖励墙** · 积分兑换与排行 |
+
+### 家族互助
+
+| 生活物品领用 | 领用申请 |
+| --- | --- |
+| ![生活物品领用](docs/screenshots/supplies.jpg)<br>**生活物品领用** · 库存与审批 | ![领用申请](docs/screenshots/supply-request.jpg)<br>**领用申请** · 申请后进入审批 |
+| ![家族众筹](docs/screenshots/funding.jpg)<br>**家族众筹** · 目标进度与支持 | ![众筹账目](docs/screenshots/funding-detail.jpg)<br>**众筹账目** · 逐笔明细与导出 |
+| ![扶贫帮扶](docs/screenshots/aid.jpg)<br>**扶贫帮扶** · 对象台账与帮扶记录 | ![帮扶详情](docs/screenshots/aid-detail.jpg)<br>**帮扶详情** · 资金、物资与走访时间线 |
+
+### 连接与管理
+
+| 消息中心 | 家庭工具箱 |
+| --- | --- |
+| ![消息中心](docs/screenshots/messages.jpg)<br>**消息中心** · 提醒与未读 | ![家庭工具箱](docs/screenshots/toolbox.jpg)<br>**工具箱** · 日历、健康、技能等 |
+| ![我的与家庭](docs/screenshots/profile.jpg)<br>**我的与家庭** · 模式切换与数据备份 | ![运营管理后台](docs/screenshots/admin.jpg)<br>**管理后台** · 成员、内容与报表 |
+
+### 手机端
+
+| 手机首页 | 手机众筹 |
+| --- | --- |
+| ![手机首页](docs/screenshots/mobile-home.jpg) | ![手机众筹](docs/screenshots/mobile-funding.jpg) |
+
 ## 架构
 
 ```mermaid
@@ -102,6 +144,7 @@ npm start         # http://localhost:8787
 │   ├── store.js        # 状态、家庭隔离、备份
 │   ├── ui.js           # 通用组件
 │   └── views/          # 15 个页面模块
+├── docs/screenshots/   # README 界面截图
 └── server/
     ├── src/
     │   ├── alipay.js   # RSA2 签名/验签、下单、退款
@@ -137,6 +180,14 @@ npm test        # 17 项：账本、签名验签、完整 API 链路（离线，
 2. 面向社会公众的扶贫募捐需要《慈善法》规定的公开募捐资格，或与具备资质的慈善组织合作；请勿用本项目直接对外公开募捐。
 3. 上线前建议补充：短信/微信登录、接口限流、操作审计、数据库备份、HTTPS 与严格的 `APP_ORIGINS`。
 4. 支付宝密钥只放在服务端环境变量或文件中，切勿提交到仓库。
+
+## 支持作者
+
+这个项目从想法、设计、前后端联调到支付账本，前后改了很多轮。如果它对你有所帮助，欢迎扫码打赏，金额随意、完全自愿；打赏不影响功能使用，也不改变 MIT 许可。
+
+<img src="docs/screenshots/alipay-donate.jpg" alt="支付宝扫码打赏，金额随意" width="360">
+
+**支付宝扫码 · 金额随意 · 感谢支持**
 
 ## 开源协议
 
